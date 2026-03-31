@@ -1,0 +1,86 @@
+.page {
+  min-height: 100vh;
+  background: #141414;
+  padding: 80px 4%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.backBtn:hover { color: #e50914; }
+
+.heading {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.empty {
+  color: #777;
+  font-size: 1.1rem;
+  margin-top: 60px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  position: relative;
+  cursor: pointer;
+}
+
+.poster {
+  width: 100%;
+  border-radius: 4px;
+  transition: transform 0.3s;
+}
+
+.poster:hover { transform: scale(1.05); }
+
+.info {
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  color: #fff;
+  font-size: 0.85rem;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 120px;
+}
+
+.removeBtn {
+  background: none;
+  border: 1px solid #555;
+  color: #aaa;
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.removeBtn:hover {
+  border-color: #e50914;
+  color: #e50914;
+}
